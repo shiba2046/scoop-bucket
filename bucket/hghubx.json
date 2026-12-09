@@ -1,12 +1,12 @@
 {
-    "version": "3.7.0",
+    "version": "3.7.2",
     "description": "Cross-platform short-drama client built with Tauri 2, React and Rust.",
     "homepage": "https://github.com/zxsos/HGhubX",
     "license": "PolyForm-Noncommercial-1.0.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zxsos/HGhubX/releases/download/v3.7.0/HGhubX_3.7.0_x64_portable.zip",
-            "hash": "c3d1b5bff8711e2b03341112e1a369a191ea8590826774971fca07037a3a2c25"
+            "url": "https://github.com/zxsos/HGhubX/releases/download/v3.7.2/HGhubX_3.7.2_x64_portable.zip",
+            "hash": "24d9ed595ca928de753947dd73ac0c2fdeaa3ed93857a96ec3e1d9bd47e84de5"
         }
     },
     "bin": "HGhubX.exe",
