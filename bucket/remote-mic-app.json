@@ -1,14 +1,14 @@
 {
-    "version": "1.0.146",
+    "version": "1.0.148",
     "description": "无线麦 Windows 版：把小米遥控器 2 Pro、谷歌 Chromecast 遥控器变成远程按键和语音输入工具。支持按键映射、鼠标操作、Quicker，以及搜狗、微信、豆包和 Chatterfly。QQ群：89641716。",
     "homepage": "https://github.com/ZSTDJan/windows-remote-mic-app",
     "license": "GPL-3.0",
-    "url": "https://github.com/ZSTDJan/windows-remote-mic-app/releases/download/v1.0.146/RemoteMicRC003-1.0.146-portable-unsigned.zip",
-    "hash": "e438652cb14bceecdd5def76d89d33733a246f28025165ff57f6552a24389688",
-    "extract_dir": "无线麦 win版 1.0.146",
+    "url": "https://github.com/ZSTDJan/windows-remote-mic-app/releases/download/v1.0.148/RemoteMicRC003-1.0.148-portable-unsigned.zip",
+    "hash": "f662ce6c3457b49b2d1af2ec65ce50befc0f7cb5d2f665ee5098f0c4be939219",
+    "extract_dir": "无线麦 win版 1.0.148",
     "shortcuts": [
         [
-            "无线麦 win版 1.0.146.exe",
+            "无线麦 win版 1.0.148.exe",
             "无线麦 win版"
         ]
     ],
